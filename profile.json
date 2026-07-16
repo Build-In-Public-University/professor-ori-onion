@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "ONION",
+  "slug": "onion",
+  "repo": "professor-ori-onion",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 456,
+  "active_days": 45,
+  "first_seen": "2025-03-02T20:03:37.804000+00:00",
+  "last_seen": "2026-01-18T13:43:32.440000+00:00",
+  "top_channels": [
+    {
+      "channel": "🎵✍️franklins-log",
+      "messages": 346
+    },
+    {
+      "channel": "general",
+      "messages": 66
+    },
+    {
+      "channel": "🎨🕹️emergent-log",
+      "messages": 15
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 15
+    },
+    {
+      "channel": "loofahs-log",
+      "messages": 10
+    },
+    {
+      "channel": "feedback-exchange",
+      "messages": 2
+    },
+    {
+      "channel": "knowledge-rating",
+      "messages": 1
+    },
+    {
+      "channel": "knowledge-unit-tests",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 40
+    },
+    {
+      "handle": "Metasyn",
+      "count": 38
+    },
+    {
+      "handle": "Emergent",
+      "count": 8
+    },
+    {
+      "handle": "Tim",
+      "count": 6
+    },
+    {
+      "handle": "vidhvat",
+      "count": 5
+    },
+    {
+      "handle": "Loofah",
+      "count": 4
+    },
+    {
+      "handle": "tessus",
+      "count": 3
+    },
+    {
+      "handle": "unknown_user_7e0c5a1073",
+      "count": 2
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/onion?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.521492+00:00"
+}
